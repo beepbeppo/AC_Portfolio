@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asset Sources & Credits</title>
+  <style>
+    :root {
+      --bg: #121214;
+      --card-bg: #1e1e22;
+      --border: #2e2e34;
+      --text-main: #f4f4f6;
+      --text-muted: #a1a1aa;
+      --accent: #60a5fa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { color: var(--text-muted); }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 2rem 0 1rem;
+      color: var(--text-main);
+    }
+
+
+    .asset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+    .preview {
+      height: 160px;
+      background: #161618;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .preview img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .preview audio {
+      width: 100%;
+    }
+
+
+    .card-body {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .asset-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .asset-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .source-link {
+      margin-top: auto;
+      font-size: 0.85rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .source-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <a href="../index.html" class="back-link">← Back to Project</a>
+      <h1>Asset Sources & Credits</h1>
+      <p>A directory of all visual, audio, and third-party assets used in this project.</p>
+    </header>
+
+    <h2>Art Assets</h2>
+    <div class="asset-grid">
+      
+      <div class="card">
+        <div class="preview">
+          <img src="assets/claw.png" alt="Image of Claw Machine Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Claw Machine Free</div>
+          <div class="asset-meta">Created by: ithappy</div>
+          <a href="https://assetstore.unity.com/packages/3d/props/claw-machine-free-409820" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/cartoon.png" alt="Image of Cartoon Animals Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Little Friends-Cartoon Animals-Lite</div>
+          <div class="asset-meta">Created by: Southport Art Studio</div>
+          <a href="https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/little-friends-cartoon-animals-lite-262505" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/lovely.png" alt="Image of Lovely Animals Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Lovely Animals PACK</div>
+          <div class="asset-meta">Created by: JKTimmons</div>
+          <a href="https://assetstore.unity.com/packages/3d/characters/animals/lovely-animals-pack-92629" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/coin.png" alt="Image of Coin Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Stylized Coin Pack</div>
+          <div class="asset-meta">Created by: PolyKebap</div>
+          <a href="https://assetstore.unity.com/packages/3d/props/stylized-coin-pack-15-coins-gold-silver-bronze-wood-340494" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/duck.png" alt="Image of Duck Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Yellow Duck Character</div>
+          <div class="asset-meta">Created by: ASEED</div>
+          <a href="https://assetstore.unity.com/packages/3d/characters/animals/birds/yellow-duck-character-324681" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/third.png" alt="Image of First Person + Third Person Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">First Person + Third Person | Character Controllers</div>
+          <div class="asset-meta">Created by: Unity Technologies</div>
+          <a href="https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/subway.png" alt="Image of Subway Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Modular Subway Tunnels</div>
+          <div class="asset-meta">Created by: Abandoned World</div>
+          <a href="https://assetstore.unity.com/packages/3d/environments/industrial/modular-subway-tunnels-317175" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/factory.png" alt="Image of Abandoned Factory Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Abandoned Factory - Lite</div>
+          <div class="asset-meta">Created by: Tiragames assets</div>
+          <a href="https://assetstore.unity.com/packages/3d/props/industrial/abandoned-factory-lite-62597" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/screw.png" alt="Image of Screws Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Screw Head Pack - Free</div>
+          <div class="asset-meta">Created by: Dirk Jacobasch</div>
+          <a href="https://assetstore.unity.com/packages/3d/props/screw-heads-pack-free-170388" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <img src="assets/horror.png" alt="Image of Horror Puzzle Items Asset">
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Retro PSX Horror Puzzle Item Pack</div>
+          <div class="asset-meta">Created by: RetroGig</div>
+          <a href="https://assetstore.unity.com/packages/3d/props/retro-psx-horror-puzzle-item-pack-icon-lowpoly-250188" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>      
+
+    </div>
+
+    <h2>Audio & Sound Effects</h2>
+    <div class="asset-grid">
+      
+      <div class="card">
+        <div class="preview">
+          <audio controls src="assets/mech.png"></audio>
+        </div>
+        <div class="card-body">
+          <div class="asset-title">UI - Mechanical (Free Sample Pack)</div>
+          <div class="asset-meta">Created by: InspectorJ Audio</div>
+          <a href="https://assetstore.unity.com/packages/audio/sound-fx/ui-mechanical-free-sample-pack-148704" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <audio controls src="assets/screw.mp3"></audio>
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Screwing and Unscrewing Brass</div>
+          <div class="asset-meta">Created by: nettimato (Freesound)</div>
+          <a href="https://pixabay.com/sound-effects/film-special-effects-screwing-and-unscrewing-brass-31579/" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <audio controls src="assets/gears.mp3"></audio>
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Rusty Gears</div>
+          <div class="asset-meta">Created by: Clagnar (Freesound)</div>
+          <a href="https://pixabay.com/sound-effects/film-special-effects-rusty-gears-62898/" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <audio controls src="assets/fan.mp3"></audio>
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Ceiling Fan Hum</div>
+          <div class="asset-meta">Created by: ZenoSounds</div>
+          <a href="https://pixabay.com/sound-effects/film-special-effects-ceiling-fan-hum-625134/" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preview">
+          <audio controls src="assets/cute.mp3"></audio>
+        </div>
+        <div class="card-body">
+          <div class="asset-title">Cute - Cute Music</div>
+          <div class="asset-meta">Created by: kulishov</div>
+          <a href="https://pixabay.com/music/cartoons-cute-cute-music-629142/" target="_blank" class="source-link">Original Source ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
